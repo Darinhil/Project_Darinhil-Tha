@@ -1,0 +1,25 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+const Square_1 = __importDefault(require("./Square"));
+const Rectangle_1 = __importDefault(require("./Rectangle"));
+const Circle_1 = __importDefault(require("./Circle"));
+const square = new Square_1.default(0, 0, 5);
+console.log("Square");
+console.log("Width:", square.getWidth());
+console.log("Height:", square.getHeight());
+console.log("Area:", square.getArea());
+console.log("----------------");
+const rectangle = new Rectangle_1.default(0, 0, 10, 5);
+console.log("Rectangle");
+console.log("Width:", rectangle.getWidth());
+console.log("Height:", rectangle.getHeight());
+console.log("Area:", rectangle.getArea());
+console.log("----------------");
+const circle = new Circle_1.default(0, 0, 3);
+console.log("Circle");
+console.log("Width:", circle.getWidth());
+console.log("Height:", circle.getHeight());
+console.log("Area:", circle.getArea());
